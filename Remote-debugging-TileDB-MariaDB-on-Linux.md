@@ -23,7 +23,7 @@ git clone git@github.com:TileDB-Inc/TileDB-MariaDB.git
 
 ## Build TileDB Core
 
-`* ~workspace/TileDB` is the location of cloned TileDB
+* `~workspace/TileDB` is the location of cloned TileDB
 
 ```bash
 cd TileDB
@@ -35,8 +35,8 @@ sudo make install-tiledb
 
 ## Build MYTILE storage engine
 
-`* ~workspace/server` is the location of cloned MariaDB
-`* ~workspace/TileDB-MariaDB` is the location of cloned TileDB-MariaDB
+* `~workspace/server` is the location of cloned MariaDB
+* `~workspace/TileDB-MariaDB` is the location of cloned TileDB-MariaDB
 
 ```bash
 cd ~/workspace/server/storage
