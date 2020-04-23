@@ -16,7 +16,7 @@ sudo apt update
 ### Clone required repositories
 
 ```bash
-git clone https://github.com/TileDB-Inc/TileDB.git -b 2.0.0-rc2
+git clone https://github.com/TileDB-Inc/TileDB.git -b 2.0.0-rc4
 git clone git@github.com:MariaDB/server.git -b 10.4
 git clone git@github.com:TileDB-Inc/TileDB-MariaDB.git
 ```
@@ -28,7 +28,7 @@ git clone git@github.com:TileDB-Inc/TileDB-MariaDB.git
 ```bash
 cd TileDB
 mkdir build && cd build
-cmake -DTILEDB_VERBOSE=OFF -DTILEDB_S3=ON -DTILEDB_SERIALIZATION=ON -DCMAKE_BUILD_TYPE=Debug -DCMAKE_INSTALL_PREFIX=/usr ..
+cmake -DTILEDB_VERBOSE=OFF -DTILEDB_S3=ON -DTILEDB_SERIALIZATION=ON -DCMAKE_BUILD_TYPE=Debug -DCMAKE_INSTALL_PREFIX=/usr/local ..
 make -j4
 sudo make install-tiledb
 ```
